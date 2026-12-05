@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@600;700;800&family=Cormorant+Garamond:ital,wght@0,700;1,500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=3">
+<link rel="stylesheet" href="styles.css?v=5">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -24,7 +24,8 @@
 </head>
 <body>
 
-<div class="preview-bar">Design preview for review. Not the live store, and not final copy: anything in [brackets] is waiting on Steven.</div>
+<div class="preview-bar">Design preview for review. Not the live store<span class="hide-sm">, and not final copy</span>: anything in [brackets] waits on Steven.</div>
+<a class="announce" href="#gift">Order by [ORDER-BY DATE] for Christmas delivery</a>
 
 <header class="nav">
   <div class="nav__inner">
@@ -36,14 +37,33 @@
       <a href="#story">Our Story</a>
     </nav>
     <a class="btn btn--red btn--sm" href="#gift">Give a gift</a>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menu"><span></span><span></span><span></span></button>
   </div>
+  <nav class="menu" id="menu" aria-label="Mobile" hidden>
+    <a href="https://www.honorguardcoffee.com/">Coffee</a>
+    <a href="#top">Rare Ground</a>
+    <a href="#gift">Gifts</a>
+    <a href="#story">Our Story</a>
+    <a href="#faq-h">Questions</a>
+  </nav>
 </header>
 
 <main id="top">
 
   <section class="hero">
+    <div class="hero__media">
     <div class="hero__photo">
-      <img src="img/hero-kitchen.jpg" alt="A bag of Venus' Rare Ground coffee and an enamel mug on a wooden kitchen counter against a blue wall" width="2000" height="1333">
+      <img src="img/hero-kitchen.jpg" alt="A bag of Venus' Rare Ground coffee and an enamel mug on a wooden kitchen counter against a blue wall" width="1536" height="1024">
+    </div>
+    <svg class="seal" viewBox="0 0 200 200" role="img" aria-label="Order for Christmas">
+      <path fill="#A1070D" d="M100 4l12 10 15-5 8 13 16 1 2 16 14 7-3 15 11 11-8 14 6 15-12 10 1 16-15 6-4 15-16 1-9 13-15-5-12 10-12-10-15 5-9-13-16-1-4-15-15-6 1-16-12-10 6-15-8-14 11-11-3-15 14-7 2-16 16-1 8-13 15 5z" transform="translate(0 2)"/>
+      <defs><path id="arc" d="M38 118A64 64 0 1 1 162 118"/></defs>
+      <text class="seal__text"><textPath href="#arc" startOffset="50%" text-anchor="middle">Order for Christmas</textPath></text>
+      <g fill="none" stroke="#F1E9DC" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="84" y="94" width="32" height="22" rx="2"/><path d="M80 86h40v8H80zM100 86v30M100 86c-4-8-14-8-12-2s12 2 12 2c0 0 10 4 12-2s-8-6-12 2"/>
+        <path d="M74 128q26 18 52 0"/>
+      </g>
+    </svg>
     </div>
     <div class="hero__card">
       <h1><span class="hero__kicker">Rare single origin coffee of the month club</span>Give the best coffee, every month</h1>
@@ -55,15 +75,7 @@
         <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg>Community support</li>
       </ul>
     </div>
-    <svg class="seal" viewBox="0 0 200 200" role="img" aria-label="Order for Christmas">
-      <path fill="#A1070D" d="M100 4l12 10 15-5 8 13 16 1 2 16 14 7-3 15 11 11-8 14 6 15-12 10 1 16-15 6-4 15-16 1-9 13-15-5-12 10-12-10-15 5-9-13-16-1-4-15-15-6 1-16-12-10 6-15-8-14 11-11-3-15 14-7 2-16 16-1 8-13 15 5z" transform="translate(0 2)"/>
-      <defs><path id="arc" d="M38 118A64 64 0 1 1 162 118"/></defs>
-      <text class="seal__text"><textPath href="#arc" startOffset="50%" text-anchor="middle">Order for Christmas</textPath></text>
-      <g fill="none" stroke="#F1E9DC" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
-        <rect x="84" y="94" width="32" height="22" rx="2"/><path d="M80 86h40v8H80zM100 86v30M100 86c-4-8-14-8-12-2s12 2 12 2c0 0 10 4 12-2s-8-6-12 2"/>
-        <path d="M74 128q26 18 52 0"/>
-      </g>
-    </svg>
+
   </section>
 
   <section class="answer" aria-label="Quick answer">
@@ -73,6 +85,13 @@
       <p class="answer__orderby">Order by [ORDER-BY DATE] for Christmas delivery.</p>
     </div>
   </section>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee__track">
+      <span>Specialty grade, always</span><span>Roasted to order</span><span>Veteran-owned</span><span>Nampa, ID</span><span>If you aren't satisfied, we'll make it right</span>
+      <span>Specialty grade, always</span><span>Roasted to order</span><span>Veteran-owned</span><span>Nampa, ID</span><span>If you aren't satisfied, we'll make it right</span>
+    </div>
+  </div>
 
   <section class="mission">
     <h2>We're on a mission to support veterans</h2>
@@ -102,7 +121,7 @@
   </section>
 
   <section class="community">
-    <h2>Join the Honorguard<br>Coffee community</h2>
+    <h2>Join the Honorguard <br>Coffee community</h2>
     <p class="community__sub">Specialty-grade coffee, roasted to order and shipped by a veteran-owned company in Nampa, ID.</p>
     <div class="community__row">
       <img class="card card--tall" src="img/bag-tree.jpg" alt="A bag of Rare Ground coffee resting in a tree" loading="lazy" width="900" height="600">
@@ -149,10 +168,10 @@
   <section class="how" aria-labelledby="how-h">
     <div class="wrap">
       <h2 id="how-h">How it works</h2>
-      <ol>
-        <li><strong>One coffee a month.</strong> Each month is a different specialty-grade single origin. Single origins change with the seasons.</li>
-        <li><strong>Roasted to order.</strong> Usually within 48 hours of the order, shipped 1 to 3 days after roasting.</li>
-        <li><strong>At your door in about a week from roast.</strong> 12 oz, whole bean, drip or coarse ground.</li>
+      <ol class="steps">
+        <li><span class="steps__n">01</span><h3>One coffee a month</h3><p>Each month is a different specialty-grade single origin. Single origins change with the seasons.</p></li>
+        <li><span class="steps__n">02</span><h3>Roasted to order</h3><p>Usually within 48 hours of the order, shipped 1 to 3 days after roasting.</p></li>
+        <li><span class="steps__n">03</span><h3>At your door in about a week from roast</h3><p>12 oz, whole bean, drip or coarse ground.</p></li>
       </ol>
     </div>
   </section>
@@ -177,6 +196,7 @@
 
   <section class="faq" aria-labelledby="faq-h">
     <div class="wrap">
+      <p class="eyebrow eyebrow--ink">FAQs</p>
       <h2 id="faq-h">Questions</h2>
       <details><summary>What is a coffee of the month club?</summary><p>A subscription that sends a different coffee each month. Ours sends one specialty-grade single origin coffee a month, roasted to order, in a 12 oz bag.</p></details>
       <details><summary>What is single origin coffee?</summary><p>Coffee from one place rather than a blend. Each month's bag lists its origin country, and this page and the product page list the region, producer, process and tasting notes.</p></details>
@@ -192,15 +212,31 @@
   </section>
 
   <section class="final">
+    <div class="final__card">
     <p class="final__line">A rare single origin coffee, every month.</p>
+    <p class="final__sub">$23.40 a month on subscription. Cancel any time.</p>
     <a class="btn btn--red" href="https://www.honorguardcoffee.com/products/single-origin-coffee-of-the-month?selling_plan=690341675283">Start the subscription</a>
+    </div>
   </section>
 
 </main>
 
 <footer class="footer">
-  <p>Honorguard Coffee, Inc. Veteran-owned, Nampa, ID. <a href="mailto:steven@honorguard.coffee">steven@honorguard.coffee</a></p>
+  <div class="footer__inner">
+    <div class="footer__cols">
+      <div><h4>Shop</h4><a href="https://www.honorguardcoffee.com/">All coffee</a><a href="#top">Rare Ground</a><a href="#gift">Gifts</a></div>
+      <div><h4>Company</h4><a href="#story">Our story</a><a href="#faq-h">Questions</a><a href="mailto:steven@honorguard.coffee">Email us</a></div>
+    </div>
+    <p class="footer__meta">Honorguard Coffee, Inc. Veteran-owned, Nampa, ID.</p>
+    <p class="footer__word" aria-hidden="true">Honorguard</p>
+  </div>
 </footer>
+
+<script>
+  const t = document.querySelector('.nav__toggle'), m = document.getElementById('menu');
+  t.addEventListener('click', () => { const open = t.getAttribute('aria-expanded') === 'true'; t.setAttribute('aria-expanded', String(!open)); m.hidden = open; });
+  m.addEventListener('click', e => { if (e.target.tagName === 'A') { t.setAttribute('aria-expanded', 'false'); m.hidden = true; } });
+</script>
 
 </body>
 </html>
