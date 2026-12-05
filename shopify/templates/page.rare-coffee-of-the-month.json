@@ -1,0 +1,28 @@
+{
+  "sections": {
+    "main": {
+      "type": "rare-coffee-of-the-month",
+      "settings": {
+        "product": "single-origin-coffee-of-the-month",
+        "eyebrow": "Venus' Rare Ground: Coffee of the Month",
+        "heading": "Rare Single Origin Coffee of the Month Club",
+        "order_by": "",
+        "donated": ""
+      },
+      "blocks": {
+        "q1": { "type": "faq", "settings": { "question": "What is a coffee of the month club?", "answer": "<p>A subscription that sends a different coffee each month. Ours sends one specialty-grade single origin coffee a month, roasted to order, in a 12 oz bag.</p>" } },
+        "q2": { "type": "faq", "settings": { "question": "What is single origin coffee?", "answer": "<p>Coffee from one place rather than a blend. Each month's bag lists its origin country, and this page and the product page list the region, producer, process and tasting notes.</p>" } },
+        "q3": { "type": "faq", "settings": { "question": "How fresh is it?", "answer": "<p>Roasted to order, usually within 48 hours of the order. It ships 1 to 3 days after roasting and arrives roughly 7 days from roast. There is no roast date printed on the bag.</p>" } },
+        "q4": { "type": "faq", "settings": { "question": "Can I choose whole bean or ground?", "answer": "<p>Yes: whole bean, drip ground (coffee machine and pour over) or coarse ground (French press and cold brew).</p>" } },
+        "q5": { "type": "faq", "settings": { "question": "Can I cancel?", "answer": "<p>Yes, you can cancel any time. [Steven to confirm whether subscribers can skip a month in the portal.]</p>" } },
+        "q6": { "type": "faq", "settings": { "question": "Can I send it as a gift, and by when for Christmas?", "answer": "<p>[Steven to confirm the gift option and the Christmas order-by date.]</p>" } },
+        "q7": { "type": "faq", "settings": { "question": "Who roasts it?", "answer": "<p>Honorguard Coffee is a member of a Coffee Collective run by Temecula Coffee Roasters. Collectively we source, cup, roast and distribute from Southern California.</p>" } },
+        "q8": { "type": "faq", "settings": { "question": "Where does the money go?", "answer": "<p>A portion of profits supports veteran mental health programs like service dogs for veterans, through Guardian Paws Service Dogs, Heavy Hitters Project, Vital Roots Foundation and other veteran nonprofits.</p>" } },
+        "q9": { "type": "faq", "settings": { "question": "Where do you ship?", "answer": "<p>We ship to more than 20 states. [Steven to confirm; the product page currently says anywhere in the US.]</p>" } },
+        "q10": { "type": "faq", "settings": { "question": "What if I don't like it?", "answer": "<p>If you aren't satisfied, let us know and we'll make it right.</p>" } }
+      },
+      "block_order": ["q1", "q2", "q3", "q4", "q5", "q6", "q7", "q8", "q9", "q10"]
+    }
+  },
+  "order": ["main"]
+}

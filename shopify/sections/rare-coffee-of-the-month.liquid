@@ -1,0 +1,245 @@
+{% comment %}
+  Venus' Rare Ground: Coffee of the Month landing page section.
+  For /pages/rare-coffee-of-the-month (template page.rare-coffee-of-the-month.json).
+  Everything a crawler or answer engine needs (answer block, price, lot table, Q&A)
+  is server-rendered here. No Appstle widget on this page: the buy buttons go to the
+  product page, which keeps the subscription widget where it already works.
+  See shopify/INSTALL.md. Draft copy: Steven approves before publishing.
+{% endcomment %}
+
+{%- liquid
+  assign product = section.settings.product
+  assign variant = product.selected_or_first_available_variant
+  assign one_time_price = variant.price
+  assign sub_price = blank
+  assign sub_plan_id = blank
+  if variant.selling_plan_allocations.size > 0
+    assign sub_price = variant.selling_plan_allocations.first.price
+    assign sub_plan_id = variant.selling_plan_allocations.first.selling_plan.id
+  endif
+  assign subscribe_url = product.url
+  if sub_plan_id != blank
+    assign subscribe_url = product.url | append: '?selling_plan=' | append: sub_plan_id
+  endif
+-%}
+
+<div class="hg-rare" id="hg-rare-{{ section.id }}">
+  <section class="hg-rare__hero page-width">
+    <div class="hg-rare__hero-copy">
+      <p class="hg-rare__eyebrow">{{ section.settings.eyebrow }}</p>
+      <h1 class="hg-rare__h1">{{ section.settings.heading }}</h1>
+
+      <div class="hg-rare__answer">
+        <p>
+          <strong>Venus' Rare Ground</strong> is Honorguard Coffee's single origin coffee subscription.
+          Each month we ship one specialty-grade single origin coffee, roasted to order (usually within 48 hours of the order)
+          and delivered roughly 7 days from roast. 12 oz bag, whole bean, drip or coarse ground.
+          {% if product != blank %}
+            One bag is {{ one_time_price | money }}{% if sub_price != blank %}; on subscription it is {{ sub_price | money }} a month{% endif %}.
+          {% endif %}
+          Honorguard Coffee is veteran-owned and based in Nampa, ID.
+        </p>
+      </div>
+
+      <div class="hg-rare__ctas">
+        {% if product != blank %}
+          <a class="hg-rare__btn hg-rare__btn--solid" href="{{ subscribe_url }}">Start the subscription</a>
+          <a class="hg-rare__btn hg-rare__btn--line" href="#hg-rare-gift">Give it as a gift</a>
+        {% endif %}
+      </div>
+
+      {% if section.settings.order_by != blank %}
+        <p class="hg-rare__orderby">Order by {{ section.settings.order_by }} for Christmas delivery.</p>
+      {% endif %}
+
+      <ul class="hg-rare__proof">
+        <li>Specialty grade, always</li>
+        <li>Roasted to order</li>
+        <li>Veteran-owned, Nampa, ID</li>
+      </ul>
+    </div>
+
+    {% if section.settings.hero_image != blank %}
+      <div class="hg-rare__hero-media">
+        {{ section.settings.hero_image | image_url: width: 1400 | image_tag: loading: 'eager', widths: '600, 900, 1200, 1400', sizes: '(min-width: 990px) 50vw, 100vw', alt: section.settings.hero_image.alt }}
+      </div>
+    {% endif %}
+  </section>
+
+  <section class="hg-rare__lot page-width" aria-labelledby="hg-rare-lot-h">
+    <h2 id="hg-rare-lot-h">{{ section.settings.lot_month }}: {{ section.settings.lot_name }}</h2>
+    <table class="hg-rare__table">
+      <tbody>
+        {% if section.settings.lot_origin != blank %}<tr><th scope="row">Origin</th><td>{{ section.settings.lot_origin }}</td></tr>{% endif %}
+        {% if section.settings.lot_region != blank %}<tr><th scope="row">Region</th><td>{{ section.settings.lot_region }}</td></tr>{% endif %}
+        {% if section.settings.lot_producer != blank %}<tr><th scope="row">Producer</th><td>{{ section.settings.lot_producer }}</td></tr>{% endif %}
+        {% if section.settings.lot_process != blank %}<tr><th scope="row">Process</th><td>{{ section.settings.lot_process }}</td></tr>{% endif %}
+        {% if section.settings.lot_elevation != blank %}<tr><th scope="row">Elevation</th><td>{{ section.settings.lot_elevation }}</td></tr>{% endif %}
+        {% if section.settings.lot_varieties != blank %}<tr><th scope="row">Varieties</th><td>{{ section.settings.lot_varieties }}</td></tr>{% endif %}
+        {% if section.settings.lot_roast != blank %}<tr><th scope="row">Roast</th><td>{{ section.settings.lot_roast }}</td></tr>{% endif %}
+        {% if section.settings.lot_notes != blank %}<tr><th scope="row">In the cup</th><td>{{ section.settings.lot_notes }}</td></tr>{% endif %}
+      </tbody>
+    </table>
+    {% if section.settings.updated != blank %}<p class="hg-rare__updated">{{ section.settings.updated }}</p>{% endif %}
+  </section>
+
+  <section class="hg-rare__how page-width" aria-labelledby="hg-rare-how-h">
+    <h2 id="hg-rare-how-h">How it works</h2>
+    <ol class="hg-rare__steps">
+      <li><strong>One coffee a month.</strong> Each month is a different specialty-grade single origin. Single origins change with the seasons.</li>
+      <li><strong>Roasted to order.</strong> Usually within 48 hours of the order, shipped 1 to 3 days after roasting.</li>
+      <li><strong>At your door in about a week from roast.</strong> 12 oz, whole bean, drip or coarse ground.</li>
+    </ol>
+  </section>
+
+  <section class="hg-rare__gift page-width" id="hg-rare-gift" aria-labelledby="hg-rare-gift-h">
+    <h2 id="hg-rare-gift-h">Giving it as a gift</h2>
+    <div class="rte">{{ section.settings.gift_text }}</div>
+  </section>
+
+  <section class="hg-rare__mission" aria-labelledby="hg-rare-mission-h">
+    <div class="page-width">
+      <p class="hg-rare__eyebrow">What your coffee pays for</p>
+      <h2 id="hg-rare-mission-h">Good coffee first. Then the work it funds.</h2>
+      <p>
+        A portion of profits supports veteran mental health programs like service dogs for veterans.
+        {% if section.settings.donated != blank %}Since founding, we have donated over {{ section.settings.donated }}.{% endif %}
+      </p>
+      <ul class="hg-rare__strands">
+        <li><h3>Service dogs</h3></li>
+        <li><h3>Professional support services</h3></li>
+        <li><h3>Agricultural therapy</h3></li>
+      </ul>
+      <p class="hg-rare__partners">We give through Guardian Paws Service Dogs, Heavy Hitters Project and Vital Roots Foundation, and other veteran nonprofits.</p>
+    </div>
+  </section>
+
+  <section class="hg-rare__founder page-width" aria-labelledby="hg-rare-founder-h">
+    {% if section.settings.founder_image != blank %}
+      <div class="hg-rare__founder-media">
+        {{ section.settings.founder_image | image_url: width: 900 | image_tag: loading: 'lazy', widths: '450, 700, 900', sizes: '(min-width: 990px) 40vw, 100vw', alt: section.settings.founder_image.alt }}
+      </div>
+    {% endif %}
+    <div class="hg-rare__founder-copy">
+      <p class="hg-rare__eyebrow">From the founder</p>
+      <h2 id="hg-rare-founder-h">Why this coffee carries Venus' name</h2>
+      <div class="rte">{{ section.settings.founder_text }}</div>
+      <p>Honorguard Coffee is a member of a Coffee Collective run by Temecula Coffee Roasters. Collectively we source, cup, roast and distribute from Southern California.</p>
+      <p class="hg-rare__promise">If you aren't satisfied, let us know and we'll make it right.</p>
+    </div>
+  </section>
+
+  <section class="hg-rare__faq page-width" aria-labelledby="hg-rare-faq-h">
+    <h2 id="hg-rare-faq-h">Questions</h2>
+    {%- for block in section.blocks -%}
+      {%- if block.type == 'faq' -%}
+        <div class="hg-rare__qa" {{ block.shopify_attributes }}>
+          <h3>{{ block.settings.question }}</h3>
+          <div class="rte">{{ block.settings.answer }}</div>
+        </div>
+      {%- endif -%}
+    {%- endfor -%}
+  </section>
+
+  {% if product != blank %}
+    <section class="hg-rare__final page-width">
+      <p class="hg-rare__final-line">{{ section.settings.heading }}</p>
+      <a class="hg-rare__btn hg-rare__btn--solid" href="{{ subscribe_url }}">Start the subscription</a>
+    </section>
+  {% endif %}
+</div>
+
+<script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "@id": {{ canonical_url | append: '#webpage' | json }},
+    "url": {{ canonical_url | json }},
+    "name": {{ page_title | json }},
+    "description": {{ page_description | json }},
+    "dateModified": {{ page.updated_at | date: '%Y-%m-%dT%H:%M:%S%z' | json }},
+    "publisher": { "@id": {{ shop.url | append: '/#organization' | json }} }
+    {%- if product != blank -%},
+    "mainEntity": { "@id": {{ shop.url | append: product.url | append: '#product' | json }} },
+    "about": { "@id": {{ shop.url | append: product.url | append: '#product' | json }} }
+    {%- endif %}
+  }
+</script>
+
+<style>
+  #hg-rare-{{ section.id }} { --hg-ink:#191614; --hg-canvas:#F1E9DC; --hg-brass:#C39A5B; --hg-red:#A1070D; --hg-mute:#6B5F55; color:var(--hg-ink); }
+  #hg-rare-{{ section.id }} section { padding-top:72px; padding-bottom:72px; }
+  #hg-rare-{{ section.id }} .hg-rare__hero { display:grid; gap:56px; align-items:center; }
+  @media (min-width: 990px) { #hg-rare-{{ section.id }} .hg-rare__hero { grid-template-columns: 1fr 1.1fr; } #hg-rare-{{ section.id }} .hg-rare__founder { display:grid; grid-template-columns: 0.8fr 1fr; gap:72px; align-items:center; } }
+  #hg-rare-{{ section.id }} .hg-rare__eyebrow { font-family:"Barlow Condensed", var(--font-heading-family); font-weight:600; letter-spacing:.18em; text-transform:uppercase; color:var(--hg-red); font-size:1.4rem; margin:0 0 1.2rem; }
+  #hg-rare-{{ section.id }} .hg-rare__h1 { font-size:clamp(4rem, 6vw, 7.2rem); line-height:.98; margin:0 0 2.4rem; }
+  #hg-rare-{{ section.id }} .hg-rare__answer p { font-size:1.8rem; line-height:1.55; color:var(--hg-mute); max-width:56ch; }
+  #hg-rare-{{ section.id }} .hg-rare__ctas { display:flex; flex-wrap:wrap; gap:1.2rem; margin:2.8rem 0 1.6rem; }
+  #hg-rare-{{ section.id }} .hg-rare__btn { display:inline-block; padding:1.6rem 2.8rem; border:1.5px solid var(--hg-ink); border-radius:4px; font-family:"Barlow Condensed", var(--font-heading-family); font-weight:700; letter-spacing:.08em; text-transform:uppercase; text-decoration:none; font-size:1.6rem; }
+  #hg-rare-{{ section.id }} .hg-rare__btn--solid { background:var(--hg-ink); color:var(--hg-canvas); }
+  #hg-rare-{{ section.id }} .hg-rare__btn--line { color:var(--hg-ink); }
+  #hg-rare-{{ section.id }} .hg-rare__orderby { font-style:italic; font-size:1.8rem; }
+  #hg-rare-{{ section.id }} .hg-rare__proof { list-style:none; padding:1.6rem 0 0; margin:2rem 0 0; border-top:1px solid rgba(25,22,20,.15); display:flex; flex-wrap:wrap; gap:2.4rem; font-family:"Barlow Condensed", var(--font-heading-family); font-weight:600; text-transform:uppercase; letter-spacing:.06em; }
+  #hg-rare-{{ section.id }} .hg-rare__hero-media img, #hg-rare-{{ section.id }} .hg-rare__founder-media img { width:100%; height:auto; border-radius:20px; display:block; }
+  #hg-rare-{{ section.id }} .hg-rare__table { border-collapse:collapse; width:100%; max-width:760px; }
+  #hg-rare-{{ section.id }} .hg-rare__table th, #hg-rare-{{ section.id }} .hg-rare__table td { text-align:left; padding:1.2rem 1.6rem 1.2rem 0; border-bottom:1px solid rgba(25,22,20,.12); vertical-align:top; }
+  #hg-rare-{{ section.id }} .hg-rare__table th { width:30%; font-weight:600; }
+  #hg-rare-{{ section.id }} .hg-rare__updated { color:var(--hg-mute); font-size:1.4rem; }
+  #hg-rare-{{ section.id }} .hg-rare__steps { display:grid; gap:2.4rem; padding-left:2rem; }
+  @media (min-width: 750px) { #hg-rare-{{ section.id }} .hg-rare__steps { grid-template-columns: repeat(3, 1fr); } }
+  #hg-rare-{{ section.id }} .hg-rare__mission { background:#FBF8F3; text-align:center; }
+  #hg-rare-{{ section.id }} .hg-rare__mission p { max-width:64ch; margin-left:auto; margin-right:auto; color:var(--hg-mute); }
+  #hg-rare-{{ section.id }} .hg-rare__strands { list-style:none; padding:0; display:flex; flex-wrap:wrap; justify-content:center; gap:4rem; margin:3.2rem 0; }
+  #hg-rare-{{ section.id }} .hg-rare__strands h3 { margin:0; font-size:2.2rem; }
+  #hg-rare-{{ section.id }} .hg-rare__partners { font-style:italic; }
+  #hg-rare-{{ section.id }} .hg-rare__promise { font-style:italic; font-size:2rem; }
+  #hg-rare-{{ section.id }} .hg-rare__qa { border-top:1px solid rgba(25,22,20,.12); padding:2rem 0; max-width:820px; }
+  #hg-rare-{{ section.id }} .hg-rare__qa h3 { margin:0 0 .8rem; font-size:2rem; }
+  #hg-rare-{{ section.id }} .hg-rare__final { text-align:center; }
+  #hg-rare-{{ section.id }} .hg-rare__final-line { font-size:clamp(2.8rem, 4vw, 4.4rem); font-weight:700; margin:0 0 2.4rem; }
+</style>
+
+{% schema %}
+{
+  "name": "Rare Ground landing",
+  "tag": "div",
+  "class": "section-hg-rare",
+  "settings": [
+    { "type": "product", "id": "product", "label": "Subscription product (Venus' Rare Ground)" },
+    { "type": "text", "id": "eyebrow", "label": "Eyebrow", "default": "Venus' Rare Ground: Coffee of the Month" },
+    { "type": "text", "id": "heading", "label": "H1 (only H1 on the page)", "default": "Rare Single Origin Coffee of the Month Club" },
+    { "type": "text", "id": "order_by", "label": "Christmas order-by date (leave blank to hide)", "info": "Confirm with Steven and the roaster before filling in." },
+    { "type": "image_picker", "id": "hero_image", "label": "Hero image (Venus)" },
+    { "type": "header", "content": "This month's lot" },
+    { "type": "text", "id": "lot_month", "label": "Month heading", "default": "December 2026" },
+    { "type": "text", "id": "lot_name", "label": "Coffee name", "default": "Java Kayumas Natural" },
+    { "type": "text", "id": "lot_origin", "label": "Origin", "default": "East Java, Indonesia" },
+    { "type": "text", "id": "lot_region", "label": "Region", "default": "Kayumas and Curah Tatal, Situbondo" },
+    { "type": "text", "id": "lot_producer", "label": "Producer", "default": "Koperasi Surya Abada Kayumas, a cooperative of small family farms" },
+    { "type": "text", "id": "lot_process", "label": "Process", "default": "Natural" },
+    { "type": "text", "id": "lot_elevation", "label": "Elevation", "default": "About 1,000 to 1,600 meters" },
+    { "type": "text", "id": "lot_varieties", "label": "Varieties", "default": "S-795 and USDA 762" },
+    { "type": "text", "id": "lot_roast", "label": "Roast", "default": "Medium" },
+    { "type": "text", "id": "lot_notes", "label": "Tasting notes", "default": "Guava, cherry, dark chocolate, baking spice and lime" },
+    { "type": "text", "id": "updated", "label": "Updated line", "default": "Updated December 2026 for the December lot." },
+    { "type": "header", "content": "Gift" },
+    { "type": "richtext", "id": "gift_text", "label": "Gift copy", "default": "<p>[Steven to confirm how gifts work: prepaid months in Appstle, or ship to their address at checkout.]</p>" },
+    { "type": "header", "content": "Mission" },
+    { "type": "text", "id": "donated", "label": "Donated since founding (e.g. $2,200). Leave blank to hide.", "info": "Steven supplies the figure and approves showing it." },
+    { "type": "header", "content": "Founder" },
+    { "type": "image_picker", "id": "founder_image", "label": "Founder photo (Steven with Venus)" },
+    { "type": "richtext", "id": "founder_text", "label": "Founder paragraph (Steven approves)", "default": "<p>I'm Steven Ferguson. I served in the Marine Corps, and Venus is my service dog. John, also a Marine, and I started Honorguard Coffee in April 2023. Our coffees are named after military working dogs. This one is named after mine.</p>" }
+  ],
+  "blocks": [
+    {
+      "type": "faq",
+      "name": "Question",
+      "settings": [
+        { "type": "text", "id": "question", "label": "Question" },
+        { "type": "richtext", "id": "answer", "label": "Answer" }
+      ]
+    }
+  ],
+  "presets": [ { "name": "Rare Ground landing" } ]
+}
+{% endschema %}
