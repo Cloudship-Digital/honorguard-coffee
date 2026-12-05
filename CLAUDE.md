@@ -2,7 +2,7 @@
 
 Working repo for Cloudship Digital's work on honorguardcoffee.com (a Shopify store, Dawn-based custom theme that Steven Ferguson owns). Cloudship's owner is Joshua: always "Joshua", never "Josh".
 
-Nothing here deploys. The live theme is Steven's: we hand him files in `shopify/` with install steps, and he installs and tests them. Never edit the live store, post ads, or send anything to Steven or anyone else without Joshua's approval of the exact text.
+Nothing here deploys except `preview/`, a static review copy of the landing page design (its own Worker, `honorguard-coffee`, noindex; see `preview/README.md`). The live theme is Steven's: we hand him files in `shopify/` with install steps, and he installs and tests them. Never edit the live store, post ads, or send anything to Steven or anyone else without Joshua's approval of the exact text.
 
 ## Read first
 
@@ -27,6 +27,7 @@ Nothing here deploys. The live theme is Steven's: we hand him files in `shopify/
 - `docs/research/`: discoverability (SEO/GEO), Meta ad teardown, StoryBrand notes.
 - `docs/keyword-next-steps.md`: keyword research steps for Joshua.
 - `ads/meta-rare-coffee/`: creative brief and ad concepts (drafts; not launched).
+- `preview/`: static review copy of the landing page (Cloudflare Worker `honorguard-coffee`).
 - `shopify/`: landing page section and template for `/pages/rare-coffee-of-the-month`, with `INSTALL.md`.
 
 ## Current state

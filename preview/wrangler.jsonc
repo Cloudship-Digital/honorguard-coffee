@@ -1,0 +1,10 @@
+// Honorguard Coffee landing page preview: a static copy of the round 2 Figma design
+// for Joshua and Steven to review. Not the live store (that is Shopify).
+// Its own Worker, deployed from this folder (Workers Builds root directory: preview).
+// Static assets only; noindex via _headers and robots.txt.
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "honorguard-coffee",
+  "compatibility_date": "2026-10-01",
+  "assets": { "directory": "./public" }
+}

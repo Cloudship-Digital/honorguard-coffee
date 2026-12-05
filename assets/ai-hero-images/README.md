@@ -16,3 +16,4 @@ Note: the printed bag label itself says "pair veterans with service dogs", which
 - `HG_illus_mug_venus.png`: hands holding a camp mug with a border collie paw, for the mission column (transparent).
 
 Both photo remakes still show the real bag label wording "pair veterans with service dogs", which the brief bans. Steven approves before any of these go live.
+- `HG_illus_branch.png` and `HG_illus_gift.png`: redrawn coffee branch and gift (kraft bag with red ribbon) in the same hand-inked style, replacing the Bean Box crops.
