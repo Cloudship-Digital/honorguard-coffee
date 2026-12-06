@@ -34,6 +34,7 @@ ul { list-style: none; }
 .mission__col img { width: 190px; height: 190px; object-fit: contain; }
 .mission__col h3 { font: 700 26px/normal "Barlow Condensed", sans-serif; color: #191614; }
 .mission__col p { font: 400 17px/150% "Barlow", sans-serif; color: #4a4039; }
+.mission__btn { display: inline-block; margin-top: 48px; background: #a1070d; color: #f1e9dc; border-radius: 20px; padding: 20px 34px; font: 700 19px/23px "Barlow Condensed", sans-serif; letter-spacing: .06em; text-transform: uppercase; }
 
 /* Community 1440x1193 */
 .community { background: #fff; padding: 96px 0 152px; text-align: center; }
@@ -49,16 +50,13 @@ ul { list-style: none; }
 .c-review blockquote { font: 400 19px/150% "Inter", sans-serif; }
 .c-review figcaption { font: 400 13px/normal "Inter", sans-serif; letter-spacing: .2em; }
 
-/* Founder trust 1440x683 */
-.founder { background: #f1e9dc; padding: 112px 80px; display: flex; flex-direction: column; align-items: center; gap: 28px; }
-.founder h2 { width: 1000px; text-align: center; font: 800 56px/normal "Barlow Condensed", sans-serif; letter-spacing: .02em; text-transform: uppercase; color: #191614; }
-.founder__row { padding-top: 24px; display: flex; align-items: center; gap: 72px; }
-.founder__photo { width: 340px; height: 340px; border-radius: 50%; border: 6px solid #c39a5b; object-fit: cover; }
-.founder__text { width: 560px; display: flex; flex-direction: column; gap: 18px; }
-.founder__quote { font: italic 500 34px/120% "Cormorant Garamond", serif; color: #3b2a1e; }
-.founder__by { font: 600 15px/normal "Barlow Condensed", sans-serif; letter-spacing: .1em; text-transform: uppercase; color: #6b5f55; }
-.founder__checks { padding-top: 12px; display: flex; flex-direction: column; gap: 12px; }
-.founder__checks li { display: flex; align-items: center; gap: 12px; font: 500 16px/normal "Barlow", sans-serif; color: #191614; }
+/* Rare Ground card 1440x590 (Trade "Discovery Trial" layout) */
+.rg { background: #fff; padding: 96px 45px; display: flex; gap: 22px; }
+.rg__card { width: 664px; height: 398px; background: #96654e; border-radius: 24px; padding: 0 56px; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; color: #f1e9dc; }
+.rg__card h2 { font: 700 46px/105% "Cormorant Garamond", serif; letter-spacing: -.01em; }
+.rg__card p { margin: 16px 0 32px; font: 400 18px/150% "Inter", sans-serif; }
+.rg__btn { background: #191614; color: #f1e9dc; border-radius: 8px; padding: 14px 24px; font: 500 16px/normal "Inter", sans-serif; }
+.rg__photo { width: 664px; height: 398px; border-radius: 24px; object-fit: cover; }
 
 /* Phones: the Figma file has no phone design yet, so the same sections stack in one column. */
 @media (max-width: 899px) {
@@ -92,11 +90,9 @@ ul { list-style: none; }
   .c-venus { width: 78vw !important; height: 120vw !important; }
   .c-review { width: 78vw; height: auto; padding: 24px 8px 0; }
 
-  .founder { padding: 64px 20px; gap: 24px; }
-  .founder h2 { width: auto; font-size: 36px; }
-  .founder__row { flex-direction: column; gap: 28px; padding-top: 0; }
-  .founder__photo { width: 240px; height: 240px; }
-  .founder__text { width: auto; }
-  .founder__quote { font-size: 28px; text-align: center; }
-  .founder__by { text-align: center; }
+  .rg { flex-direction: column; padding: 48px 16px 64px; gap: 14px; }
+  .rg__card { width: auto; height: auto; padding: 48px 24px; border-radius: 18px; }
+  .rg__card h2 { font-size: 34px; }
+  .rg__card br { display: none; }
+  .rg__photo { width: 100%; height: auto; aspect-ratio: 664 / 398; border-radius: 18px; }
 }
