@@ -4,116 +4,67 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Rare Single Origin Coffee of the Month Club | Honorguard Coffee</title>
-<meta name="description" content="Venus' Rare Ground is Honorguard Coffee's single origin coffee subscription: one specialty-grade single origin coffee a month, roasted to order. Veteran-owned, Nampa, ID.">
 <meta name="robots" content="noindex, nofollow">
-<link rel="icon" href="img/logo.webp">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@600;700;800&family=Cormorant+Garamond:ital,wght@0,700;1,500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=5">
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "WebPage",
-  "name": "Rare Single Origin Coffee of the Month Club | Honorguard Coffee",
-  "url": "https://www.honorguardcoffee.com/pages/rare-coffee-of-the-month",
-  "about": { "@id": "https://www.honorguardcoffee.com/products/single-origin-coffee-of-the-month#product" },
-  "publisher": { "@id": "https://www.honorguardcoffee.com/#organization" }
-}
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,700;1,500&family=Inter:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=6">
+<script>
+  // Desktop is built at the Figma frame width (1440px) and scaled down to fit narrower screens.
+  function fit() { document.documentElement.style.setProperty('--z', Math.min(1, window.innerWidth / 1440)); }
+  fit(); window.addEventListener('resize', fit);
 </script>
 </head>
 <body>
+<div class="page">
 
-<div class="preview-bar">Design preview for review. Not the live store<span class="hide-sm">, and not final copy</span>: anything in [brackets] waits on Steven.</div>
-<a class="announce" href="#gift">Order by [ORDER-BY DATE] for Christmas delivery</a>
-
-<header class="nav">
-  <div class="nav__inner">
-    <a class="nav__brand" href="#top"><img src="img/logo.webp" alt="" width="40" height="40">Honorguard Coffee</a>
-    <nav class="nav__links" aria-label="Main">
+  <header class="nav">
+    <a class="nav__brand" href="#">HONORGUARD COFFEE</a>
+    <nav class="nav__right" aria-label="Main">
       <a href="https://www.honorguardcoffee.com/">Coffee</a>
-      <a href="#top">Rare Ground</a>
+      <a href="#">Rare Ground</a>
       <a href="#gift">Gifts</a>
       <a href="#story">Our Story</a>
+      <a class="nav__btn" href="#gift">Give a gift</a>
     </nav>
-    <a class="btn btn--red btn--sm" href="#gift">Give a gift</a>
-    <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menu"><span></span><span></span><span></span></button>
-  </div>
-  <nav class="menu" id="menu" aria-label="Mobile" hidden>
-    <a href="https://www.honorguardcoffee.com/">Coffee</a>
-    <a href="#top">Rare Ground</a>
-    <a href="#gift">Gifts</a>
-    <a href="#story">Our Story</a>
-    <a href="#faq-h">Questions</a>
-  </nav>
-</header>
-
-<main id="top">
+  </header>
 
   <section class="hero">
-    <div class="hero__media">
-    <div class="hero__photo">
-      <img src="img/hero-kitchen.jpg" alt="A bag of Venus' Rare Ground coffee and an enamel mug on a wooden kitchen counter against a blue wall" width="1536" height="1024">
-    </div>
-    <svg class="seal" viewBox="0 0 200 200" role="img" aria-label="Order for Christmas">
-      <path fill="#A1070D" d="M100 4l12 10 15-5 8 13 16 1 2 16 14 7-3 15 11 11-8 14 6 15-12 10 1 16-15 6-4 15-16 1-9 13-15-5-12 10-12-10-15 5-9-13-16-1-4-15-15-6 1-16-12-10 6-15-8-14 11-11-3-15 14-7 2-16 16-1 8-13 15 5z" transform="translate(0 2)"/>
-      <defs><path id="arc" d="M38 118A64 64 0 1 1 162 118"/></defs>
-      <text class="seal__text"><textPath href="#arc" startOffset="50%" text-anchor="middle">Order for Christmas</textPath></text>
-      <g fill="none" stroke="#F1E9DC" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
-        <rect x="84" y="94" width="32" height="22" rx="2"/><path d="M80 86h40v8H80zM100 86v30M100 86c-4-8-14-8-12-2s12 2 12 2c0 0 10 4 12-2s-8-6-12 2"/>
-        <path d="M74 128q26 18 52 0"/>
-      </g>
-    </svg>
-    </div>
+    <img class="hero__photo" src="img/hero-kitchen.jpg" alt="A bag of Venus' Rare Ground coffee and an enamel mug on a wooden kitchen counter against a blue wall" width="1536" height="1024">
     <div class="hero__card">
-      <h1><span class="hero__kicker">Rare single origin coffee of the month club</span>Give the best coffee, every month</h1>
-      <p class="hero__lede">We bring you exceptional coffee from around the world, delivered fresh every month. More than your daily lift, every cup helps lift up those who served.</p>
-      <a class="btn btn--red" href="#gift">Give it as a gift</a>
+      <h1>Give the best coffee, every month</h1>
+      <p class="hero__text">We bring you exceptional coffee from around the world, delivered fresh every month. More than your daily lift, every cup helps lift up those who served.</p>
+      <div><a class="hero__btn" href="#gift">Give it as a gift</a></div>
       <ul class="hero__list">
-        <li><svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="12" rx="6.5" ry="9" transform="rotate(35 12 12)"/><path d="M8.5 18.5c2-3 4.5-4 5-6.5s-.5-4.5 1.5-6.5"/></svg>Specialty grade</li>
-        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10h16v10H4z"/><path d="M3 6h18v4H3z"/><path d="M12 6v14"/><path d="M12 6c-1.5-3-5-3-5-1s3 1 5 1c2 0 5 1 5-1s-3.5-2-5 1"/></svg>Roasted to order</li>
-        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg>Community support</li>
+        <li><img src="img/icons/bean.svg" alt="" width="30" height="30">Specialty grade</li>
+        <li><img src="img/icons/box.svg" alt="" width="30" height="30">Roasted to order</li>
+        <li><img src="img/icons/heart.svg" alt="" width="30" height="30">Community support</li>
       </ul>
     </div>
-
+    <img class="hero__seal" src="img/seal.svg" alt="Order for Christmas" width="259" height="259">
   </section>
-
-  <section class="answer" aria-label="Quick answer">
-    <p><strong>Venus' Rare Ground</strong> is Honorguard Coffee's single origin coffee subscription. Each month we ship one specialty-grade single origin coffee, roasted to order (usually within 48 hours of the order) and delivered roughly 7 days from roast. 12 oz bag, whole bean, drip or coarse ground. One bag is $26; on subscription it is $23.40 a month. Honorguard Coffee is veteran-owned and based in Nampa, ID.</p>
-    <div class="answer__ctas">
-      <a class="btn btn--ink" href="https://www.honorguardcoffee.com/products/single-origin-coffee-of-the-month?selling_plan=690341675283">Start the subscription</a>
-      <p class="answer__orderby">Order by [ORDER-BY DATE] for Christmas delivery.</p>
-    </div>
-  </section>
-
-  <div class="marquee" aria-hidden="true">
-    <div class="marquee__track">
-      <span>Specialty grade, always</span><span>Roasted to order</span><span>Veteran-owned</span><span>Nampa, ID</span><span>If you aren't satisfied, we'll make it right</span>
-      <span>Specialty grade, always</span><span>Roasted to order</span><span>Veteran-owned</span><span>Nampa, ID</span><span>If you aren't satisfied, we'll make it right</span>
-    </div>
-  </div>
 
   <section class="mission">
-    <h2>We're on a mission to support veterans</h2>
+    <h2>We're on a mission to save lives</h2>
     <hr>
     <div class="mission__cols">
       <div class="mission__col">
-        <img src="img/idaho.webp" alt="" width="190" height="190" loading="lazy">
+        <img src="img/idaho.webp" alt="" width="190" height="190">
         <h3>Based in Nampa, Idaho</h3>
         <p>We're a veteran-owned coffee company in Nampa, Idaho. Every bag is roasted to order and shipped fresh, usually about a week from roast to your door.</p>
       </div>
       <div class="mission__col">
-        <img src="img/mug-venus.webp" alt="" width="190" height="190" loading="lazy">
+        <img src="img/mug-venus.webp" alt="" width="190" height="190">
         <h3>Coffee With a Mission</h3>
         <p>A portion of profits supports veteran mental health programs like Guardian Paws Service Dogs, Heavy Hitters Project and Vital Roots Foundation.</p>
       </div>
       <div class="mission__col">
-        <img src="img/branch.webp" alt="" width="190" height="190" loading="lazy">
+        <img src="img/branch.webp" alt="" width="190" height="190">
         <h3>Farm to Cup</h3>
         <p>Every coffee is specialty grade. One single-origin lot a month, with the farm, region and process listed on the page.</p>
       </div>
       <div class="mission__col" id="gift">
-        <img src="img/gift.webp" alt="" width="190" height="190" loading="lazy">
+        <img src="img/gift.webp" alt="" width="190" height="190">
         <h3>A Perfect Gift</h3>
         <p>A rare single origin on their doorstep every month. Order by [ORDER-BY DATE] for it to arrive before Christmas.</p>
       </div>
@@ -121,122 +72,37 @@
   </section>
 
   <section class="community">
-    <h2>Join the Honorguard <br>Coffee community</h2>
+    <h2>Join the Honorguard<br>Coffee community</h2>
     <p class="community__sub">Specialty-grade coffee, roasted to order and shipped by a veteran-owned company in Nampa, ID.</p>
     <div class="community__row">
-      <img class="card card--tall" src="img/bag-tree.jpg" alt="A bag of Rare Ground coffee resting in a tree" loading="lazy" width="900" height="600">
-      <div class="community__stack">
-        <figure class="review">
-          <div class="review__stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-          <blockquote>"[A real review from a Rare Ground subscriber goes here. Steven to supply one with permission to publish.]"</blockquote>
-          <figcaption>-[FIRST NAME, LAST INITIAL]</figcaption>
-        </figure>
-        <img class="card card--short" src="img/venus-delivered.jpg" alt="Venus, Steven's border collie mix, with a delivered bag of coffee" loading="lazy" width="900" height="600">
-      </div>
-      <img class="card card--tall" src="img/bag-stump.jpg" alt="A bag of Rare Ground coffee on a wooden stump" loading="lazy" width="900" height="600">
-      <div class="community__stack">
-        <img class="card card--short" src="img/bag-side.jpg" alt="Side view of a Rare Ground coffee bag" loading="lazy" width="900" height="600">
-        <div class="factcard">
-          <p>Specialty grade, always. Roasted to order. Veteran-owned.</p>
-          <p class="factcard__name">Honorguard Coffee</p>
-        </div>
-      </div>
-    </div>
-    <a class="btn btn--outline" href="https://www.honorguardcoffee.com/products/single-origin-coffee-of-the-month?selling_plan=690341675283">Start the subscription</a>
-  </section>
-
-  <section class="lot" aria-labelledby="lot-h">
-    <div class="wrap">
-      <p class="eyebrow">This month's coffee</p>
-      <h2 id="lot-h">December 2026: Java Kayumas Natural</h2>
-      <table>
-        <tbody>
-          <tr><th scope="row">Origin</th><td>East Java, Indonesia</td></tr>
-          <tr><th scope="row">Region</th><td>Kayumas and Curah Tatal, Situbondo</td></tr>
-          <tr><th scope="row">Producer</th><td>Koperasi Surya Abada Kayumas, a cooperative of small family farms</td></tr>
-          <tr><th scope="row">Process</th><td>Natural</td></tr>
-          <tr><th scope="row">Elevation</th><td>About 1,000 to 1,600 meters</td></tr>
-          <tr><th scope="row">Varieties</th><td>S-795 and USDA 762</td></tr>
-          <tr><th scope="row">Roast</th><td>Medium</td></tr>
-          <tr><th scope="row">In the cup</th><td>Guava, cherry, dark chocolate, baking spice and lime</td></tr>
-        </tbody>
-      </table>
-      <p class="lot__updated">Updated December 2026 for the December lot.</p>
+      <img class="c-tree" src="img/bag-tree.jpg" alt="A bag of Rare Ground coffee resting in a tree" width="1600" height="1067">
+      <figure class="c-review">
+        <div class="c-review__stars" aria-label="5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <blockquote>"[A real review from a Rare Ground subscriber goes here. Steven to supply one with permission to publish.]"</blockquote>
+        <figcaption>-[FIRST NAME, LAST INITIAL]</figcaption>
+      </figure>
+      <img class="c-venus" src="img/venus-delivered.jpg" alt="Venus, Steven's border collie mix, with a delivered bag of coffee" width="1600" height="1066">
+      <img class="c-stump" src="img/bag-stump.jpg" alt="A bag of Rare Ground coffee on a wooden stump" width="1600" height="1067">
     </div>
   </section>
 
-  <section class="how" aria-labelledby="how-h">
-    <div class="wrap">
-      <h2 id="how-h">How it works</h2>
-      <ol class="steps">
-        <li><span class="steps__n">01</span><h3>One coffee a month</h3><p>Each month is a different specialty-grade single origin. Single origins change with the seasons.</p></li>
-        <li><span class="steps__n">02</span><h3>Roasted to order</h3><p>Usually within 48 hours of the order, shipped 1 to 3 days after roasting.</p></li>
-        <li><span class="steps__n">03</span><h3>At your door in about a week from roast</h3><p>12 oz, whole bean, drip or coarse ground.</p></li>
-      </ol>
-    </div>
-  </section>
-
-  <section class="founder" id="story" aria-labelledby="founder-h">
-    <h2 id="founder-h">Named for a Marine's service dog.</h2>
-    <div class="founder__grid">
-      <img class="founder__photo" src="img/steven-venus.jpg" alt="Steven Ferguson with Venus, his border collie mix service dog" loading="lazy" width="900" height="1166">
-      <div>
-        <p class="founder__quote">"Our coffees are named after military working dogs. This one is named after mine."</p>
+  <section class="founder" id="story">
+    <h2>Named for a Marine’s service dog.</h2>
+    <div class="founder__row">
+      <img class="founder__photo" src="img/steven-venus.jpg" alt="Steven Ferguson with Venus, his border collie mix service dog" width="1158" height="1500">
+      <div class="founder__text">
+        <p class="founder__quote">“Our coffees are named after military working dogs. This one is named after mine.”</p>
         <p class="founder__by">Steven Ferguson, Marine Corps veteran and founder, with Venus</p>
-        <ul class="checks">
-          <li>Founded in April 2023 by two Marine veterans</li>
-          <li>96% veteran-owned</li>
-          <li>Ships to more than 20 states</li>
-          <li>If you aren't satisfied, let us know and we'll make it right</li>
+        <ul class="founder__checks">
+          <li><img src="img/icons/check.svg" alt="" width="22" height="22">Founded in April 2023 by two Marine veterans</li>
+          <li><img src="img/icons/check.svg" alt="" width="22" height="22">96% veteran-owned</li>
+          <li><img src="img/icons/check.svg" alt="" width="22" height="22">Ships to more than 20 states</li>
+          <li><img src="img/icons/check.svg" alt="" width="22" height="22">If you aren't satisfied, let us know and we'll make it right</li>
         </ul>
-        <p class="founder__roaster">Honorguard Coffee is a member of a Coffee Collective run by Temecula Coffee Roasters. Collectively we source, cup, roast and distribute from Southern California.</p>
       </div>
     </div>
   </section>
 
-  <section class="faq" aria-labelledby="faq-h">
-    <div class="wrap">
-      <p class="eyebrow eyebrow--ink">FAQs</p>
-      <h2 id="faq-h">Questions</h2>
-      <details><summary>What is a coffee of the month club?</summary><p>A subscription that sends a different coffee each month. Ours sends one specialty-grade single origin coffee a month, roasted to order, in a 12 oz bag.</p></details>
-      <details><summary>What is single origin coffee?</summary><p>Coffee from one place rather than a blend. Each month's bag lists its origin country, and this page and the product page list the region, producer, process and tasting notes.</p></details>
-      <details><summary>How fresh is it?</summary><p>Roasted to order, usually within 48 hours of the order. It ships 1 to 3 days after roasting and arrives roughly 7 days from roast. There is no roast date printed on the bag.</p></details>
-      <details><summary>Can I choose whole bean or ground?</summary><p>Yes: whole bean, drip ground (coffee machine and pour over) or coarse ground (French press and cold brew).</p></details>
-      <details><summary>Can I cancel?</summary><p>Yes, you can cancel any time. [Steven to confirm whether subscribers can skip a month in the portal.]</p></details>
-      <details><summary>Can I send it as a gift, and by when for Christmas?</summary><p>[Steven to confirm the gift option and the Christmas order-by date.]</p></details>
-      <details><summary>Who roasts it?</summary><p>Honorguard Coffee is a member of a Coffee Collective run by Temecula Coffee Roasters. Collectively we source, cup, roast and distribute from Southern California.</p></details>
-      <details><summary>Where does the money go?</summary><p>A portion of profits supports veteran mental health programs like service dogs for veterans, through Guardian Paws Service Dogs, Heavy Hitters Project, Vital Roots Foundation and other veteran nonprofits.</p></details>
-      <details><summary>Where do you ship?</summary><p>We ship to more than 20 states. [Steven to confirm; the product page currently says anywhere in the US.]</p></details>
-      <details><summary>What if I don't like it?</summary><p>If you aren't satisfied, let us know and we'll make it right.</p></details>
-    </div>
-  </section>
-
-  <section class="final">
-    <div class="final__card">
-    <p class="final__line">A rare single origin coffee, every month.</p>
-    <p class="final__sub">$23.40 a month on subscription. Cancel any time.</p>
-    <a class="btn btn--red" href="https://www.honorguardcoffee.com/products/single-origin-coffee-of-the-month?selling_plan=690341675283">Start the subscription</a>
-    </div>
-  </section>
-
-</main>
-
-<footer class="footer">
-  <div class="footer__inner">
-    <div class="footer__cols">
-      <div><h4>Shop</h4><a href="https://www.honorguardcoffee.com/">All coffee</a><a href="#top">Rare Ground</a><a href="#gift">Gifts</a></div>
-      <div><h4>Company</h4><a href="#story">Our story</a><a href="#faq-h">Questions</a><a href="mailto:steven@honorguard.coffee">Email us</a></div>
-    </div>
-    <p class="footer__meta">Honorguard Coffee, Inc. Veteran-owned, Nampa, ID.</p>
-    <p class="footer__word" aria-hidden="true">Honorguard</p>
-  </div>
-</footer>
-
-<script>
-  const t = document.querySelector('.nav__toggle'), m = document.getElementById('menu');
-  t.addEventListener('click', () => { const open = t.getAttribute('aria-expanded') === 'true'; t.setAttribute('aria-expanded', String(!open)); m.hidden = open; });
-  m.addEventListener('click', e => { if (e.target.tagName === 'A') { t.setAttribute('aria-expanded', 'false'); m.hidden = true; } });
-</script>
-
+</div>
 </body>
 </html>
