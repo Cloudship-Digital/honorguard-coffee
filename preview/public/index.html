@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,700;1,500&family=Inter:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=12">
+<link rel="stylesheet" href="styles.css?v=13">
 <script>
   // Desktop is built at the Figma frame width (1440px) and scaled down to fit narrower screens.
   function fit() { document.documentElement.style.setProperty('--z', Math.min(1, window.innerWidth / 1440)); }
@@ -117,29 +117,34 @@
   </section>
 
   <section class="mission">
-    <h2>We're on a mission to save lives</h2>
+    <h2>Exceptional Coffee. Extraordinary Purpose.</h2>
     <hr>
     <div class="mission__cols">
       <div class="mission__col">
         <img src="img/idaho.webp" alt="" width="190" height="190">
-        <h3>Based in Nampa, Idaho</h3>
-        <p>We're a veteran-owned coffee company in Nampa, Idaho. Every bag is roasted to order and shipped fresh, from roast to your door.</p>
+        <h3>Veteran-Owned. Idaho-Based.</h3>
+        <p>Freshly roasted to order by a veteran-owned company based in Nampa, Idaho.</p>
       </div>
       <div class="mission__col">
         <img src="img/mug-venus.webp" alt="" width="190" height="190">
-        <h3>Coffee With a Mission</h3>
-        <p>A portion of profits supports veteran mental health programs like Guardian Paws Service Dogs and Vital Roots Foundation.</p>
+        <h3>Coffee That Gives Back</h3>
+        <p>Every purchase helps support programs focused on veteran mental health.</p>
       </div>
       <div class="mission__col">
         <img src="img/branch.webp" alt="" width="190" height="190">
-        <h3>Farm to Cup</h3>
-        <p>Every coffee is specialty grade and fair-trade. Enjoy a single-origin bag each a month.</p>
+        <h3>Rare Coffees From Around the World</h3>
+        <p>Discover exceptional, limited-production coffees from individual growing regions.</p>
       </div>
       <div class="mission__col" id="gift">
         <img src="img/gift.webp" alt="" width="190" height="190">
-        <h3>A Perfect Gift</h3>
-        <p>A rare single origin on their doorstep every month. Order by December 12th for it to arrive before Christmas.</p>
+        <h3>A Gift That Keeps Giving</h3>
+        <p>A new coffee experience delivered to someone you love every month.</p>
       </div>
+    </div>
+    <div class="mission__raised">
+      <p class="mission__amount">$2,267.23</p>
+      <p class="mission__label">Donated to veteran mental health programs</p>
+      <p class="mission__note">Since founding in 2023, reported as of November 2, 2026.</p>
     </div>
     <a class="mission__btn" href="#">Get to know our story</a>
   </section>
@@ -159,6 +164,31 @@
     </div>
   </section>
 
+  <section class="how">
+    <div class="how__sticky">
+      <p class="how__kicker">How it works</p>
+      <h2>Three Steps to an Unforgettable Gift</h2>
+    </div>
+    <ol class="how__steps">
+      <li>
+        <img src="img/venus-delivered.jpg" alt="A veteran holding Venus, Steven's border collie mix, beside a bag of Honorguard Coffee" width="1600" height="1066" loading="lazy">
+        <h3>1. Give the Gift of Rare Coffee</h3>
+        <p>Choose a subscription and enter the recipient's delivery address.</p>
+        <a class="how__btn" href="https://www.honorguardcoffee.com/products/single-origin-coffee-of-the-month?selling_plan=690341675283">Give it as a gift</a>
+      </li>
+      <li>
+        <img src="img/roast-fresh.jpg" alt="A bag of Honorguard Coffee and a mug on a kitchen counter" width="1600" height="1067" loading="lazy">
+        <h3>2. We Roast It Fresh</h3>
+        <p>We select an exceptional single-origin coffee and roast it to order.</p>
+      </li>
+      <li>
+        <img src="img/bag-side.jpg" alt="A bag of Rare Ground coffee and a mug on a wooden stump" width="1600" height="1067" loading="lazy">
+        <h3>3. They Discover a New Coffee Every Month</h3>
+        <p>Each delivery introduces a new growing region, producer and flavor experience.</p>
+      </li>
+    </ol>
+  </section>
+
   <section class="rg">
     <div class="rg__card">
       <h2>A new rare coffee every month</h2>
@@ -166,6 +196,22 @@
       <a class="rg__btn" href="https://www.honorguardcoffee.com/products/single-origin-coffee-of-the-month?selling_plan=690341675283">Start my subscription</a>
     </div>
     <img class="rg__photo" src="img/rare-ground-still-life.jpg" alt="Bags of Honorguard Coffee with two mugs on a rust-coloured backdrop" width="1448" height="1086">
+  </section>
+
+  <section class="month">
+    <div class="month__card">
+      <p class="month__kicker">December 2026 coffee</p>
+      <h2>Java Kayumas Natural</h2>
+      <p class="month__origin">East Java, Indonesia</p>
+      <dl class="month__specs">
+        <div><dt>Roast</dt><dd>Medium</dd></div>
+        <div><dt>Process</dt><dd>Natural</dd></div>
+        <div><dt>Elevation</dt><dd>1,000&ndash;1,600 m</dd></div>
+      </dl>
+      <p class="month__label">Tasting notes</p>
+      <ul class="month__notes"><li>Guava</li><li>Cherry</li><li>Dark chocolate</li><li>Baking spice</li><li>Lime</li></ul>
+      <p class="month__story">Grown by small family farms around Kayumas and Curah Tatal in Indonesia.</p>
+    </div>
   </section>
 
   <section class="faq">
