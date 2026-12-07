@@ -1,12 +1,12 @@
 /* Built from Figma "V3 Gift Box: round 2" (frame 12:3, 1440px wide). Sizes are Figma pixels. */
 * { box-sizing: border-box; }
-body { margin: 0; background: #f1e9dc; -webkit-font-smoothing: antialiased; }
+body { margin: 0; background: #fff; -webkit-font-smoothing: antialiased; }
 img { display: block; }
 a { color: inherit; text-decoration: none; }
 h1, h2, h3, p, ul, figure, blockquote { margin: 0; padding: 0; }
 ul { list-style: none; }
 
-.page { width: 1440px; margin: 0 auto; background: #f1e9dc; zoom: var(--z, 1); }
+.page { width: 1440px; margin: 0 auto; background: #fff; zoom: var(--z, 1); }
 
 /* Nav 1440x102 */
 .nav { height: 102px; padding: 22px 80px; background: #191614; display: flex; justify-content: space-between; align-items: center; }
