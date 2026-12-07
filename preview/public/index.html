@@ -8,11 +8,99 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,700;1,500&family=Inter:wght@400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=7">
+<link rel="stylesheet" href="styles.css?v=8">
 <script>
   // Desktop is built at the Figma frame width (1440px) and scaled down to fit narrower screens.
   function fit() { document.documentElement.style.setProperty('--z', Math.min(1, window.innerWidth / 1440)); }
   fit(); window.addEventListener('resize', fit);
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "What is Venus' Rare Ground coffee of the month?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Venus' Rare Ground is Honorguard Coffee's single origin coffee subscription. Each month we ship one specialty-grade single origin coffee, roasted to order, in a 12 oz bag. Honorguard Coffee is veteran-owned and based in Nampa, ID."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How does the single origin coffee subscription work?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "You get a different single origin coffee every month. It is roasted to order, usually within 48 hours of the order, ships 1 to 3 days after roasting and arrives roughly 7 days from roast."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How much is the coffee subscription?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "One bag is $26. On the monthly subscription it is $23.40 a month."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Can I choose whole bean or ground coffee?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes: whole bean, drip ground (coffee machine and pour over) or coarse ground (French press and cold brew)."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Can I give the coffee subscription as a gift?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes. Order by December 12th for it to arrive before Christmas."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Who roasts Honorguard Coffee?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Honorguard Coffee is a member of a Coffee Collective run by Temecula Coffee Roasters. Collectively we source, cup, roast and distribute from Southern California."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Does Honorguard Coffee support veterans?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "A portion of profits supports veteran mental health programs like service dogs for veterans, through Guardian Paws Service Dogs, Vital Roots Foundation and other veteran nonprofits."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Where do you ship?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "We ship to more than 20 states."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Can I cancel?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes, you can cancel any time."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What if I don't like it?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "If you aren't satisfied, let us know and we'll make it right."
+   }
+  }
+ ]
+}
 </script>
 </head>
 <body>
@@ -51,22 +139,22 @@
       <div class="mission__col">
         <img src="img/idaho.webp" alt="" width="190" height="190">
         <h3>Based in Nampa, Idaho</h3>
-        <p>We're a veteran-owned coffee company in Nampa, Idaho. Every bag is roasted to order and shipped fresh, usually about a week from roast to your door.</p>
+        <p>We're a veteran-owned coffee company in Nampa, Idaho. Every bag is roasted to order and shipped fresh, from roast to your door.</p>
       </div>
       <div class="mission__col">
         <img src="img/mug-venus.webp" alt="" width="190" height="190">
         <h3>Coffee With a Mission</h3>
-        <p>A portion of profits supports veteran mental health programs like Guardian Paws Service Dogs, Heavy Hitters Project and Vital Roots Foundation.</p>
+        <p>A portion of profits supports veteran mental health programs like Guardian Paws Service Dogs and Vital Roots Foundation.</p>
       </div>
       <div class="mission__col">
         <img src="img/branch.webp" alt="" width="190" height="190">
         <h3>Farm to Cup</h3>
-        <p>Every coffee is specialty grade. One single-origin lot a month, with the farm, region and process listed on the page.</p>
+        <p>Every coffee is specialty grade and fair-trade. Enjoy a single-origin bag each a month.</p>
       </div>
       <div class="mission__col" id="gift">
         <img src="img/gift.webp" alt="" width="190" height="190">
         <h3>A Perfect Gift</h3>
-        <p>A rare single origin on their doorstep every month. Order by [ORDER-BY DATE] for it to arrive before Christmas.</p>
+        <p>A rare single origin on their doorstep every month. Order by December 12th for it to arrive before Christmas.</p>
       </div>
     </div>
     <a class="mission__btn" href="#">Get to know our story</a>
@@ -89,11 +177,28 @@
 
   <section class="rg">
     <div class="rg__card">
-      <h2>A new rare coffee every month<br>with Venus' Rare Ground</h2>
+      <h2>A new rare coffee every month</h2>
       <p>Rare single origins from around the world are out there.<br>Ready to taste your way through them?</p>
       <a class="rg__btn" href="https://www.honorguardcoffee.com/products/single-origin-coffee-of-the-month?selling_plan=690341675283">Start my subscription</a>
     </div>
-    <img class="rg__photo" src="img/bag-side.jpg" alt="A bag of Rare Ground coffee and a mug on a wooden stump" width="1600" height="1067">
+    <img class="rg__photo" src="img/rare-ground-still-life.jpg" alt="Bags of Honorguard Coffee with two mugs on a rust-coloured backdrop" width="1448" height="1086">
+  </section>
+
+  <section class="faq">
+    <p class="faq__kicker">FAQs</p>
+    <h2>Straight answers about Rare Ground</h2>
+    <div class="faq__list">
+      <details><summary>What is Venus' Rare Ground coffee of the month?<span aria-hidden="true">+</span></summary><p>Venus' Rare Ground is Honorguard Coffee's single origin coffee subscription. Each month we ship one specialty-grade single origin coffee, roasted to order, in a 12 oz bag. Honorguard Coffee is veteran-owned and based in Nampa, ID.</p></details>
+      <details><summary>How does the single origin coffee subscription work?<span aria-hidden="true">+</span></summary><p>You get a different single origin coffee every month. It is roasted to order, usually within 48 hours of the order, ships 1 to 3 days after roasting and arrives roughly 7 days from roast.</p></details>
+      <details><summary>How much is the coffee subscription?<span aria-hidden="true">+</span></summary><p>One bag is $26. On the monthly subscription it is $23.40 a month.</p></details>
+      <details><summary>Can I choose whole bean or ground coffee?<span aria-hidden="true">+</span></summary><p>Yes: whole bean, drip ground (coffee machine and pour over) or coarse ground (French press and cold brew).</p></details>
+      <details><summary>Can I give the coffee subscription as a gift?<span aria-hidden="true">+</span></summary><p>Yes. Order by December 12th for it to arrive before Christmas. [Steven to confirm how gifts are set up at checkout.]</p></details>
+      <details><summary>Who roasts Honorguard Coffee?<span aria-hidden="true">+</span></summary><p>Honorguard Coffee is a member of a Coffee Collective run by Temecula Coffee Roasters. Collectively we source, cup, roast and distribute from Southern California.</p></details>
+      <details><summary>Does Honorguard Coffee support veterans?<span aria-hidden="true">+</span></summary><p>A portion of profits supports veteran mental health programs like service dogs for veterans, through Guardian Paws Service Dogs, Vital Roots Foundation and other veteran nonprofits.</p></details>
+      <details><summary>Where do you ship?<span aria-hidden="true">+</span></summary><p>We ship to more than 20 states. [Steven to confirm.]</p></details>
+      <details><summary>Can I cancel?<span aria-hidden="true">+</span></summary><p>Yes, you can cancel any time. [Steven to confirm whether subscribers can skip a month.]</p></details>
+      <details><summary>What if I don't like it?<span aria-hidden="true">+</span></summary><p>If you aren't satisfied, let us know and we'll make it right.</p></details>
+    </div>
   </section>
 
 </div>
