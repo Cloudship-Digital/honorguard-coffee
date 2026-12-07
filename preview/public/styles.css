@@ -63,11 +63,11 @@ ul { list-style: none; }
 .faq h2 { margin: 0 0 56px; font: 700 56px/normal "Cormorant Garamond", serif; letter-spacing: -.01em; color: #1e1e1e; }
 .faq__list { width: 996px; margin: 0 auto; text-align: left; border-bottom: 1px solid #e3e3e3; }
 .faq details { border-top: 1px solid #e3e3e3; padding: 38px 12px; }
-.faq summary { display: flex; justify-content: space-between; align-items: center; cursor: pointer; list-style: none; font: 400 18px/normal "Inter", sans-serif; color: #1e1e1e; }
+.faq summary { display: flex; justify-content: space-between; align-items: center; cursor: pointer; list-style: none; gap: 24px; font: 500 22px/130% "Inter", sans-serif; color: #111; }
 .faq summary::-webkit-details-marker { display: none; }
-.faq summary span { font: 400 24px/1 "Inter", sans-serif; transition: transform .2s; }
+.faq summary span { flex: none; font: 400 28px/1 "Inter", sans-serif; transition: transform .2s; }
 .faq details[open] summary span { transform: rotate(45deg); }
-.faq details p { margin-top: 14px; font: 400 16px/155% "Inter", sans-serif; color: #4a4039; }
+.faq details p { margin-top: 14px; font: 400 18px/155% "Inter", sans-serif; color: #333; }
 
 /* Phones: the Figma file has no phone design yet, so the same sections stack in one column. */
 @media (max-width: 899px) {
@@ -110,5 +110,6 @@ ul { list-style: none; }
   .faq h2 { font-size: 36px; margin: 0 0 32px; }
   .faq__list { width: auto; }
   .faq details { padding: 24px 4px; }
-  .faq summary { font-size: 16px; gap: 16px; }
+  .faq summary { font-size: 18px; gap: 16px; }
+  .faq details p { font-size: 16px; }
 }
