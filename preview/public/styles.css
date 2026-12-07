@@ -60,8 +60,7 @@ ul { list-style: none; }
 
 /* FAQ (Trade layout) */
 .faq { background: #fff; padding: 128px 0 112px; text-align: center; }
-.faq__kicker { font: 400 13px/normal "Inter", sans-serif; letter-spacing: .2em; text-transform: uppercase; color: #1e1e1e; }
-.faq h2 { margin: 16px 0 56px; font: 700 56px/normal "Cormorant Garamond", serif; letter-spacing: -.01em; color: #1e1e1e; }
+.faq h2 { margin: 0 0 56px; font: 700 56px/normal "Cormorant Garamond", serif; letter-spacing: -.01em; color: #1e1e1e; }
 .faq__list { width: 996px; margin: 0 auto; text-align: left; border-bottom: 1px solid #e3e3e3; }
 .faq details { border-top: 1px solid #e3e3e3; padding: 38px 12px; }
 .faq summary { display: flex; justify-content: space-between; align-items: center; cursor: pointer; list-style: none; font: 400 18px/normal "Inter", sans-serif; color: #1e1e1e; }
@@ -108,7 +107,7 @@ ul { list-style: none; }
   .rg__card br { display: none; }
   .rg__photo { width: 100%; height: auto; aspect-ratio: 608 / 398; border-radius: 18px; }
   .faq { padding: 64px 16px; }
-  .faq h2 { font-size: 36px; margin: 12px 0 32px; }
+  .faq h2 { font-size: 36px; margin: 0 0 32px; }
   .faq__list { width: auto; }
   .faq details { padding: 24px 4px; }
   .faq summary { font-size: 16px; gap: 16px; }
