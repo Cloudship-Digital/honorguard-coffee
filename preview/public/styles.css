@@ -38,7 +38,7 @@ ul { list-style: none; }
 .mission__raised { margin-top: 64px; display: flex; flex-direction: column; align-items: center; gap: 6px; }
 .mission__amount { font: 800 64px/normal "Barlow Condensed", sans-serif; color: #a1070d; }
 .mission__label { font: 700 26px/normal "Barlow Condensed", sans-serif; color: #191614; }
-.mission__note { font: 400 17px/normal "Barlow", sans-serif; color: #6b5f57; }
+.mission__photo { width: 360px; height: 358px; object-fit: cover; border-radius: 24px; margin-bottom: 18px; }
 .mission__btn { display: inline-block; margin-top: 48px; background: #a1070d; color: #f1e9dc; border-radius: 20px; padding: 20px 34px; font: 700 19px/23px "Barlow Condensed", sans-serif; letter-spacing: .06em; text-transform: uppercase; }
 
 /* Community 1440x1193 */
@@ -77,18 +77,24 @@ ul { list-style: none; }
 /* FAQ (Trade layout) */
 /* This month's coffee */
 .month { background: #fff; padding: 0 45px 96px; }
-.month__card { border: 1px solid #e3e3e3; border-radius: 24px; padding: 48px 56px; color: #1e1e1e; }
-.month__kicker { font: 400 13px/normal "Inter", sans-serif; letter-spacing: .2em; text-transform: uppercase; color: #6b5f57; }
-.month h2 { margin-top: 12px; font: 700 48px/normal "Cormorant Garamond", serif; }
-.month__origin { margin-top: 4px; font: 400 18px/normal "Inter", sans-serif; color: #6b5f57; }
-.month__specs { display: flex; margin: 32px 0 0; padding-top: 32px; border-top: 1px solid #e3e3e3; }
+.month__heading { text-align: center; margin-bottom: 40px; font: 700 56px/normal "Cormorant Garamond", serif; color: #1e1e1e; }
+.month__card { background: #a1070d; border-radius: 24px; padding: 48px 56px; color: #fef9f5; }
+.month__kicker { font: 400 13px/normal "Inter", sans-serif; letter-spacing: .2em; text-transform: uppercase; color: rgba(254,249,245,.8); }
+.month__card h2 { margin-top: 12px; font: 700 48px/normal "Cormorant Garamond", serif; }
+.month__origin { margin-top: 4px; font: 400 18px/normal "Inter", sans-serif; color: rgba(254,249,245,.8); }
+.month__specs { display: flex; margin: 32px 0 0; padding-top: 32px; border-top: 1px solid rgba(254,249,245,.3); }
 .month__specs div { flex: 1; }
-.month__specs dt { font: 400 14px/normal "Inter", sans-serif; color: #6b5f57; }
+.month__specs dt { font: 400 14px/normal "Inter", sans-serif; color: rgba(254,249,245,.8); }
 .month__specs dd { margin: 6px 0 0; font: 600 22px/normal "Inter", sans-serif; }
-.month__label { margin-top: 32px; font: 400 14px/normal "Inter", sans-serif; color: #6b5f57; }
+.month__label { margin-top: 32px; font: 400 14px/normal "Inter", sans-serif; color: rgba(254,249,245,.8); }
 .month__notes { list-style: none; padding: 0; margin: 12px 0 0; display: flex; flex-wrap: wrap; gap: 10px; }
-.month__notes li { border: 1px solid #d9cfc4; border-radius: 999px; padding: 8px 18px; font: 400 15px/normal "Inter", sans-serif; }
-.month__story { margin-top: 28px; font: 400 18px/150% "Inter", sans-serif; color: #333; }
+.month__notes li { border: 1px solid rgba(254,249,245,.6); border-radius: 999px; padding: 8px 18px; font: 400 15px/normal "Inter", sans-serif; }
+.month__story { margin-top: 28px; font: 400 18px/150% "Inter", sans-serif; }
+.month__story strong { font-weight: 600; }
+
+/* Floating subscription button, shown from the "What's on this month?" section to the end of the page */
+.float-btn { position: fixed; right: 40px; bottom: 32px; z-index: 50; background: #a1070d; color: #fef9f5; border-radius: 999px; padding: 18px 30px; font: 700 18px/22px "Barlow Condensed", sans-serif; letter-spacing: .06em; text-transform: uppercase; box-shadow: 0 8px 24px rgba(0,0,0,.25); opacity: 0; transform: translateY(16px); pointer-events: none; transition: opacity .25s, transform .25s; }
+.float-btn.is-on { opacity: 1; transform: none; pointer-events: auto; }
 
 .faq { background: #fff; padding: 128px 0 112px; text-align: center; }
 .faq h2 { margin: 0 0 56px; font: 700 56px/normal "Cormorant Garamond", serif; letter-spacing: -.01em; color: #1e1e1e; }
@@ -151,7 +157,10 @@ ul { list-style: none; }
   .how__btn { margin-top: 20px; }
   .month { padding: 0 16px 64px; }
   .month__card { padding: 32px 24px; border-radius: 18px; }
-  .month h2 { font-size: 36px; }
+  .month__heading { font-size: 38px; margin-bottom: 24px; }
+  .month__card h2 { font-size: 36px; }
+  .mission__photo { width: 280px; height: 278px; }
+  .float-btn { right: 16px; bottom: 16px; left: 16px; text-align: center; }
   .month__specs { flex-direction: column; gap: 16px; }
   .month__specs dd { font-size: 20px; }
   .faq { padding: 64px 16px; }
