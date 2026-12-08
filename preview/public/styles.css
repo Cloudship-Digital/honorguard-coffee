@@ -91,6 +91,7 @@ html, body { overflow-x: clip; }
 .month__card { border: 1px solid #e3e3e3; border-radius: 24px; padding: 48px 56px; color: #1e1e1e; }
 .month__kicker { display: inline-block; background: #a1070d; color: #fef9f5; border-radius: 999px; padding: 8px 16px; font: 400 13px/normal "Inter", sans-serif; letter-spacing: .2em; text-transform: uppercase; }
 .month__card h2 { margin-top: 12px; font: 700 48px/normal "Cormorant Garamond", serif; }
+.month__hl { color: #a1070d; }
 .month__origin { margin-top: 4px; font: 400 18px/normal "Inter", sans-serif; color: #6b5f57; }
 .month__specs { display: flex; margin: 32px 0 0; padding-top: 32px; border-top: 1px solid #e3e3e3; }
 .month__specs div { flex: 1; }
