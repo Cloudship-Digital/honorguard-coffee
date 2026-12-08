@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,700;1,500&family=Inter:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=17">
+<link rel="stylesheet" href="styles.css?v=18">
 <script>
   // Desktop is built at the Figma frame width (1440px) and scaled down to fit narrower screens.
   function fit() { document.documentElement.style.setProperty('--z', Math.min(1, window.innerWidth / 1440)); }
@@ -232,12 +232,6 @@
   </section>
 
 </div>
-<a class="float-btn" href="https://www.honorguardcoffee.com/products/single-origin-coffee-of-the-month?selling_plan=690341675283">Give Coffee Subscription</a>
-<script>
-// Floating button: shown from the end of the Rare Ground card to the end of the page
-(function(){var b=document.querySelector('.float-btn'),m=document.querySelector('.month');
-function f(){b.classList.toggle('is-on',m.getBoundingClientRect().top<innerHeight);}
-addEventListener('scroll',f,{passive:true});addEventListener('resize',f);f();})();
-</script>
+<a class="float-btn is-on" href="https://www.honorguardcoffee.com/products/single-origin-coffee-of-the-month?selling_plan=690341675283">Give Coffee Subscription</a>
 </body>
 </html>
