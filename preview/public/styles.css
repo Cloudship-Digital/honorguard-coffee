@@ -154,11 +154,11 @@ html, body { overflow-x: clip; }
   .c-venus { width: 78vw !important; height: 120vw !important; }
   .c-review { width: 78vw; height: auto; padding: 24px 8px 0; }
 
-  .rg { flex-direction: column; padding: 48px 16px 64px; gap: 14px; }
+  .rg { display: block; padding: 48px 16px 64px; }
   .rg__card { width: auto; height: auto; padding: 48px 24px; border-radius: 18px; }
   .rg__card h2 { font-size: 34px; }
   .rg__card br { display: none; }
-  .rg__photo { width: 100%; height: auto; aspect-ratio: 608 / 398; border-radius: 18px; }
+  .rg__photo { display: block; width: 100%; height: auto; max-height: none; aspect-ratio: 608 / 398; margin-top: 14px; border-radius: 18px; }
   .mission__raised { margin-top: 40px; }
   .mission__amount { font-size: 52px; }
   .mission__label { font-size: 22px; }
