@@ -125,14 +125,18 @@ html, body { overflow-x: clip; }
   .nav__right a:not(.nav__btn) { display: none; }
   .nav__btn { font-size: 15px; padding: 12px 20px; }
 
-  .hero { height: auto; padding: 24px 16px 40px; }
+  .hero { height: auto; padding: 0 0 24px; }
   .hero__photo, .hero__card, .hero__seal { position: relative; left: auto; top: auto; }
-  .hero__photo { width: 100%; height: auto; aspect-ratio: 1291 / 860; border-radius: 18px; }
-  .hero__card { width: auto; height: auto; margin: -40px 12px 0; padding: 32px 24px; gap: 24px; }
-  .hero h1 { font-size: 44px; }
-  .hero__text { font-size: 18px; }
+  .hero__photo { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-position: 55% 60%; border-radius: 0; }
+  .hero__card { width: auto; height: auto; margin: 0; padding: 28px 20px 0; gap: 20px; border-radius: 0; box-shadow: none; }
+  .hero h1 { font-size: 42px; }
+  .hero__text { font-size: 17px; }
+  .hero__btn { display: block; text-align: center; }
+  .hero__list { padding-top: 4px; display: grid; grid-template-columns: 1fr 1fr; gap: 14px 12px; }
+  .hero__list li { font-size: 16px; gap: 10px; }
+  .hero__list img { width: 26px; height: 26px; }
   .mission__intro { width: auto; font-size: 17px; margin-bottom: 40px; }
-  .hero__seal { position: absolute; right: 8px; top: 4px; width: 110px; height: 110px; }
+  .hero__seal { position: absolute; left: 12px; right: auto; top: 12px; width: 96px; height: 96px; }
 
   .mission { padding: 64px 20px; }
   .mission h2 { font-size: 36px; }
