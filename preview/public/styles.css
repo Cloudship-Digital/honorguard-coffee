@@ -7,6 +7,10 @@ h1, h2, h3, p, ul, figure, blockquote { margin: 0; padding: 0; }
 ul { list-style: none; }
 
 .page { width: 1440px; margin: 0 auto; background: #fff; zoom: var(--z, 1); }
+/* Coloured bands (nav, mission) run to both edges of wide screens; content stays 1440 wide */
+html, body { overflow-x: clip; }
+.nav { box-shadow: 0 0 0 100vmax #191614; clip-path: inset(0 -100vmax); }
+.mission { box-shadow: 0 0 0 100vmax #fef9f5; clip-path: inset(0 -100vmax); }
 
 /* Nav 1440x102 */
 .nav { height: 102px; padding: 22px 80px; background: #191614; display: flex; justify-content: space-between; align-items: center; }
