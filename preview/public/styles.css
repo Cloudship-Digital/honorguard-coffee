@@ -21,10 +21,14 @@ html, body { overflow-x: clip; }
 /* Hero 1440x1068 */
 .hero { position: relative; height: 1068px; background: #fff; overflow: hidden; }
 .hero__photo { position: absolute; left: 103px; top: 89px; width: 1291px; height: 860px; object-fit: cover; border-radius: 28px; }
-.hero__card { position: absolute; left: 42px; top: 149px; width: 659px; height: 665px; background: #fff; border-radius: 22px; box-shadow: 0 24px 60px rgba(0,0,0,.16); padding: 48px 56px; display: flex; flex-direction: column; justify-content: center; gap: 34px; }
+.hero__card { position: absolute; left: 42px; top: 149px; width: 659px; height: auto; background: #fff; border-radius: 22px; box-shadow: 0 24px 60px rgba(0,0,0,.16); padding: 48px 56px; display: flex; flex-direction: column; justify-content: center; gap: 26px; }
 .hero h1 { font: 800 68px/96% "Barlow Condensed", sans-serif; color: #191614; }
 .hero__text { font: 400 20px/150% "Barlow", sans-serif; color: #191614; }
 .hero__btn { display: inline-block; background: #a1070d; color: #f1e9dc; border-radius: 20px; padding: 20px 34px; font: 700 19px/23px "Barlow Condensed", sans-serif; letter-spacing: .06em; text-transform: uppercase; }
+.hero__price p { display: flex; align-items: baseline; gap: 10px; }
+.hero__now { font: 800 36px/1 "Barlow Condensed", sans-serif; color: #191614; }
+.hero__per, .hero__was { font: 400 17px/normal "Barlow", sans-serif; color: #6b5f57; }
+.hero__price .hero__details { display: block; margin-top: 6px; font: 500 16px/normal "Barlow", sans-serif; color: #6b5f57; }
 .hero__list { padding-top: 8px; display: flex; flex-direction: column; gap: 18px; }
 .hero__list li { display: flex; align-items: center; gap: 14px; font: 600 18px/normal "Barlow", sans-serif; color: #191614; }
 .hero__seal { position: absolute; left: 1105px; top: 33px; width: 259px; height: 259px; }
@@ -33,6 +37,8 @@ html, body { overflow-x: clip; }
 .mission { background: #fef9f5; padding: 96px 80px 104px; text-align: center; }
 .mission h2 { font: 800 56px/normal "Barlow Condensed", sans-serif; letter-spacing: .01em; text-transform: uppercase; color: #191614; }
 .mission hr { border: 0; height: 1px; background: #b9ac9c; margin: 32px 0 56px; }
+.mission__intro { width: 900px; margin: 0 auto 56px; font: 400 19px/155% "Barlow", sans-serif; color: #4a4039; }
+.mission__intro p + p { margin-top: 12px; }
 .mission__cols { display: flex; gap: 48px; align-items: flex-start; }
 .mission__col { width: 284px; display: flex; flex-direction: column; align-items: center; gap: 20px; }
 .mission__col img { width: 190px; height: 190px; object-fit: contain; }
@@ -124,6 +130,7 @@ html, body { overflow-x: clip; }
   .hero__card { width: auto; height: auto; margin: -40px 12px 0; padding: 32px 24px; gap: 24px; }
   .hero h1 { font-size: 44px; }
   .hero__text { font-size: 18px; }
+  .mission__intro { width: auto; font-size: 17px; margin-bottom: 40px; }
   .hero__seal { position: absolute; right: 8px; top: 4px; width: 110px; height: 110px; }
 
   .mission { padding: 64px 20px; }
