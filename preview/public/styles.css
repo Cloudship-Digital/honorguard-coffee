@@ -21,7 +21,7 @@ html, body { overflow-x: clip; }
 /* Hero 1440x1068 */
 .hero { position: relative; height: 1068px; background: #fff; overflow: hidden; }
 .hero__photo { position: absolute; left: 103px; top: 89px; width: 1291px; height: 860px; object-fit: cover; border-radius: 28px; }
-.hero__card { position: absolute; left: 42px; top: 149px; width: 659px; height: auto; background: #fff; border-radius: 22px; box-shadow: 0 24px 60px rgba(0,0,0,.16); padding: 48px 56px; display: flex; flex-direction: column; justify-content: center; gap: 26px; }
+.hero__card { position: absolute; left: 42px; top: 149px; width: 580px; height: auto; background: #fff; border-radius: 22px; box-shadow: 0 24px 60px rgba(0,0,0,.16); padding: 48px 44px 48px 56px; display: flex; flex-direction: column; justify-content: center; gap: 26px; }
 .hero h1 { font: 800 68px/96% "Barlow Condensed", sans-serif; color: #191614; }
 .hero__text { font: 400 20px/150% "Barlow", sans-serif; color: #191614; }
 .hero__btn { display: inline-block; background: #a1070d; color: #f1e9dc; border-radius: 20px; padding: 20px 34px; font: 700 19px/23px "Barlow Condensed", sans-serif; letter-spacing: .06em; text-transform: uppercase; }
